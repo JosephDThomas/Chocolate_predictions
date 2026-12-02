@@ -1,4 +1,4 @@
-#Problem overview
+# Problem overview
 
 ### There are three different types of products: A, B and C that are sold from a warehouse. Each of these is a pallet of chocolate bars that are being sold to stores across the region.
 
